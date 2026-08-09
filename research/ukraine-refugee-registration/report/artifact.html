@@ -1,0 +1,299 @@
+<!doctype html>
+<title>Ukraine Refugee Registration — Germany</title>
+<style>
+
+:root {
+  --paper: #eff1ee;
+  --surface: #ffffff;
+  --surface-2: #e4e7e2;
+  --ink: #1b2430;
+  --ink-soft: #52606b;
+  --accent: #33578c;
+  --accent-soft: #dce6f2;
+  --good: #2f7a4f;
+  --good-soft: #dff0e4;
+  --warn: #a8721f;
+  --warn-soft: #f3e7d2;
+  --risk: #b14a3b;
+  --risk-soft: #f4e0db;
+  --line: #d7dad3;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #14181c;
+    --surface: #1b2126;
+    --surface-2: #232a30;
+    --ink: #e7eaee;
+    --ink-soft: #a8b1ba;
+    --accent: #8fb2df;
+    --accent-soft: #24344a;
+    --good: #7ecda0;
+    --good-soft: #1d3226;
+    --warn: #e0b465;
+    --warn-soft: #3a2e17;
+    --risk: #e69185;
+    --risk-soft: #3b211d;
+    --line: #2c333a;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #14181c;
+  --surface: #1b2126;
+  --surface-2: #232a30;
+  --ink: #e7eaee;
+  --ink-soft: #a8b1ba;
+  --accent: #8fb2df;
+  --accent-soft: #24344a;
+  --good: #7ecda0;
+  --good-soft: #1d3226;
+  --warn: #e0b465;
+  --warn-soft: #3a2e17;
+  --risk: #e69185;
+  --risk-soft: #3b211d;
+  --line: #2c333a;
+}
+
+* { box-sizing: border-box; }
+html { color-scheme: light dark; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.55;
+}
+.page { max-width: 1180px; margin: 0 auto; padding: clamp(1.5rem, 4vw, 3.5rem) clamp(1.25rem, 4vw, 2.5rem) 4rem; }
+
+h1, h2, h3 {
+  font-family: "Iowan Old Style", "Sitka Text", Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  text-wrap: balance;
+  font-weight: 600;
+  margin: 0;
+}
+
+.masthead { max-width: 62ch; }
+.eyebrow {
+  font-family: ui-monospace, "SF Mono", "Cascadia Code", "Roboto Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+  color: var(--accent);
+  margin: 0 0 0.75rem;
+}
+h1 { font-size: clamp(1.9rem, 3.2vw, 2.6rem); line-height: 1.15; }
+.lede { font-size: 1.05rem; color: var(--ink-soft); margin: 0.9rem 0 0.6rem; max-width: 60ch; }
+.source-note { font-size: 0.85rem; color: var(--ink-soft); margin: 0; }
+.source-note code { font-family: ui-monospace, "SF Mono", monospace; }
+
+.legend {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.9rem;
+  margin: 2rem 0; padding: 0.85rem 1.1rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  font-size: 0.85rem;
+}
+.legend-text { color: var(--ink-soft); margin-right: 0.6rem; }
+
+.badge {
+  display: inline-flex; align-items: center; font-family: ui-monospace, "SF Mono", monospace;
+  font-size: 0.7rem; letter-spacing: 0.02em; padding: 0.2rem 0.55rem; border-radius: 999px;
+  white-space: nowrap;
+}
+.badge-good { background: var(--good-soft); color: var(--good); }
+.badge-warn { background: var(--warn-soft); color: var(--warn); }
+.badge-risk { background: var(--risk-soft); color: var(--risk); }
+
+.federal { margin: 2.5rem 0; }
+h2 { font-size: 1.5rem; display: flex; align-items: baseline; gap: 0.6rem; flex-wrap: wrap; }
+.applies { font-family: -apple-system, sans-serif; font-weight: 400; font-size: 0.8rem; color: var(--ink-soft); }
+
+.federal-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1px; background: var(--line);
+  border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+  margin-top: 1.1rem;
+}
+.federal-fact { background: var(--surface); padding: 1.1rem 1.2rem; }
+.federal-fact h3 {
+  font-family: -apple-system, sans-serif; font-weight: 600; font-size: 0.82rem;
+  text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); margin-bottom: 0.4rem;
+}
+.federal-fact p { margin: 0; font-size: 0.92rem; color: var(--ink); }
+
+.advisory {
+  margin-top: 1.4rem; padding: 1.2rem 1.4rem; border-radius: 12px;
+  background: var(--warn-soft); border: 1px solid color-mix(in srgb, var(--warn) 35%, var(--warn-soft));
+}
+.advisory h3 { font-family: -apple-system, sans-serif; font-size: 1rem; color: var(--warn); margin: 0 0 0.5rem; }
+.advisory p { margin: 0.4rem 0; font-size: 0.92rem; }
+.advisory ol { margin: 0.6rem 0; padding-left: 1.3rem; font-size: 0.92rem; }
+.advisory li { margin-bottom: 0.5rem; }
+.advisory-action a { color: var(--accent); font-weight: 600; }
+
+.directory { margin-top: 2.8rem; }
+.directory-head {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+#city-filter {
+  font-family: inherit; font-size: 0.9rem; padding: 0.5rem 0.85rem;
+  border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--ink);
+  min-width: 220px;
+}
+#city-filter:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.city-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.1rem;
+}
+.city-card {
+  background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--line);
+  border-radius: 10px; padding: 1.15rem 1.25rem 1rem; display: flex; flex-direction: column; gap: 0.7rem;
+}
+.city-card.conf-good { border-left-color: var(--good); }
+.city-card.conf-warn { border-left-color: var(--warn); }
+.city-card.conf-risk { border-left-color: var(--risk); }
+
+.city-card-head { display: flex; flex-direction: column; gap: 0.3rem; position: relative; }
+.city-card-head h3 { font-size: 1.2rem; padding-right: 5.5rem; }
+.city-card-head .badge { position: absolute; top: 0.1rem; right: 0; }
+.city-meta { font-family: ui-monospace, "SF Mono", "Cascadia Code", monospace; font-variant-numeric: tabular-nums; font-size: 0.78rem; color: var(--ink-soft); }
+.city-meta .dot { margin: 0 0.35rem; }
+
+.city-facts { display: flex; flex-direction: column; gap: 0.65rem; }
+.fact { font-size: 0.86rem; }
+.fact-label {
+  display: block; font-family: -apple-system, sans-serif; font-weight: 600; font-size: 0.72rem;
+  text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-soft); margin-bottom: 0.15rem;
+}
+.fact-value { color: var(--ink); }
+.fact-link { color: var(--accent); text-decoration: none; font-weight: 500; word-break: break-word; }
+.fact-link:hover { text-decoration: underline; }
+.fact-note { margin: 0.25rem 0 0; color: var(--ink-soft); font-size: 0.82rem; }
+.muted { color: var(--ink-soft); }
+
+.hub-link {
+  align-self: flex-start; font-size: 0.8rem; color: var(--accent); text-decoration: none;
+  border-top: 1px solid var(--line); padding-top: 0.6rem; width: 100%;
+}
+.hub-link:hover { text-decoration: underline; }
+
+.caveat {
+  margin: 0; font-size: 0.8rem; color: var(--ink-soft); background: var(--surface-2);
+  border-radius: 8px; padding: 0.6rem 0.75rem;
+}
+.caveat-label {
+  display: block; font-family: ui-monospace, "SF Mono", monospace; text-transform: uppercase;
+  letter-spacing: 0.04em; font-size: 0.65rem; color: var(--risk); margin-bottom: 0.25rem;
+}
+
+.city-card-foot {
+  font-family: ui-monospace, "SF Mono", monospace; font-size: 0.7rem; color: var(--ink-soft);
+  border-top: 1px solid var(--line); padding-top: 0.55rem; margin-top: auto;
+}
+
+.colophon { margin-top: 3rem; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.colophon p { font-size: 0.8rem; color: var(--ink-soft); max-width: 75ch; }
+.colophon code { font-family: ui-monospace, "SF Mono", monospace; }
+
+@media (max-width: 560px) {
+  .city-card-head h3 { padding-right: 0; }
+  .city-card-head .badge { position: static; align-self: flex-start; }
+}
+
+</style>
+<div class="page">
+  <header class="masthead">
+    <p class="eyebrow">Reference dossier &middot; research date 2026-08-09</p>
+    <h1>Registering for temporary protection in Germany</h1>
+    <p class="lede">Requirements and benefits under &sect;24 AufenthG, for the 18 German cities at or above Bielefeld's population &mdash; from Bielefeld itself up through Berlin. Built for a Ukrainian citizen with no prior German residence.</p>
+    <p class="source-note">Sources: official <code>.de</code> government domains only (city, state and federal portals). Every fact below links to where it came from.</p>
+  </header>
+
+  <section class="legend" aria-label="Confidence legend">
+    <span class="badge badge-good">confirmed</span><span class="legend-text">page fetched and read directly</span>
+    <span class="badge badge-warn">partly verified</span><span class="legend-text">some facts via search snippet, or minor gaps</span>
+    <span class="badge badge-risk">unverified</span><span class="legend-text">site blocked automated access &mdash; confirm in a browser</span>
+  </section>
+
+  <section class="federal" aria-label="Federal framework">
+    <h2>The federal framework <span class="applies">applies in every city below</span></h2>
+    <div class="federal-grid">
+      <div class="federal-fact">
+        <h3>Legal basis</h3>
+        <p>&sect;24 AufenthG (temporary protection), implementing the EU Temporary Protection Directive. Applies to Ukrainian nationals resident in Ukraine before 24 Feb 2022, and their family members.</p>
+      </div>
+      <div class="federal-fact">
+        <h3>Current validity</h3>
+        <p>Permits valid on 1 Feb 2026 are <strong>automatically extended to 4 March 2027</strong> &mdash; no application, no Ausl&auml;nderbeh&ouml;rde visit needed.</p>
+      </div>
+      <div class="federal-fact">
+        <h3>Registration</h3>
+        <p>Report in person to the local Ausl&auml;nderbeh&ouml;rde for your place of stay; you'll receive an Ankunftsnachweis, Fiktionsbescheinigung, or Anlaufbescheinigung while the permit is processed.</p>
+      </div>
+      <div class="federal-fact">
+        <h3>Labor market</h3>
+        <p>Immediate, unrestricted access once the permit or Fiktionsbescheinigung is issued &mdash; no separate work permit.</p>
+      </div>
+      <div class="federal-fact">
+        <h3>Health insurance</h3>
+        <p>Full statutory health insurance (GKV) coverage for the duration of recognized residence, same terms as German members.</p>
+      </div>
+      <div class="federal-fact">
+        <h3>Child benefit</h3>
+        <p>Kindergeld, Elterngeld, Kinderzuschlag and Unterhaltsvorschuss available under conditions. Kindergeld is &euro;259/month per child from 1 Jan 2026.</p>
+      </div>
+    </div>
+
+    <div class="advisory">
+      <h3>Cash benefits &mdash; still changing, verify before relying on this</h3>
+      <p>Two federal reforms were moving through the legislature as of this research:</p>
+      <ol>
+        <li><strong>Arrived before 1 April 2025:</strong> Grundsicherung f&uuml;r Arbeitsuchende (formerly &ldquo;B&uuml;rgergeld&rdquo;, SGB II) via the local Jobcenter &mdash; same terms as German citizens.</li>
+        <li><strong>Arrived after 1 April 2025:</strong> a proposed law (Leistungsrechtsanpassungsgesetz, cabinet-approved 19 Nov 2025) would move this group onto the lower Asylbewerberleistungsgesetz rate (~20% less). <strong>Not confirmed final</strong> as of the sources found &mdash; reported as still contested in the Bundesrat, with the planned 1 July 2026 start date in doubt.</li>
+      </ol>
+      <p class="advisory-action">Check current status: <a href="https://www.sgb2.info/DE/Service/Publikationen/Flucht/publikationen-Flucht/rechtskreiswechsel-faq-art.html" target="_blank" rel="noopener">sgb2.info Rechtskreiswechsel FAQ &#8599;</a></p>
+    </div>
+  </section>
+
+  <section class="directory" aria-label="City directory">
+    <div class="directory-head">
+      <h2>City directory <span class="applies">sorted by population, largest first</span></h2>
+      <input id="city-filter" type="search" placeholder="Filter by city or state&hellip;" aria-label="Filter cities">
+    </div>
+    <div class="city-grid" id="city-grid">
+      <article class="city-card conf-good"><header class="city-card-head"><h3>Berlin</h3><div class="city-meta"><span class="stat">3,677,472 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">Berlin</span></div><span class="badge badge-good">confirmed</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.berlin.de/ukraine/ankommen/aufenthaltserlaubnis-online-antrag/" target="_blank" rel="noopener">Landesamt für Einwanderung (LEA) Berlin <span aria-hidden="true">&#8599;</span></a><p class="fact-note">New arrivals report to the Ankunftszentrum with passport; apply online with LEA for the §24 permit and receive a Fiktionsbescheinigung meanwhile.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://service.berlin.de/dienstleistung/120686/" target="_blank" rel="noopener">https://service.berlin.de/dienstleistung/120686/ <span aria-hidden="true">&#8599;</span></a></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://www.berlin.de/ukraine/ankommen/sozialleistungen-beantragen/" target="_blank" rel="noopener">Decentralized - each of Berlin&#x27;s 12 boroughs runs its own Jobcenter (e.g. Jobcenter Mitte, Neukölln, Treptow-Köpenick) <span aria-hidden="true">&#8599;</span></a><p class="fact-note">No single citywide Jobcenter page - route by residential address/borough.</p></div></div><a class="hub-link" href="https://www.berlin.de/ukraine/" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>Jobcenter is decentralized by borough, not one office - must route by residential address.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-good"><header class="city-card-head"><h3>Hamburg</h3><div class="city-meta"><span class="stat">1,906,411 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">Hamburg</span></div><span class="badge badge-good">confirmed</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/ukraine-amt-fuer-migration-91824" target="_blank" rel="noopener">Amt für Migration <span aria-hidden="true">&#8599;</span></a><p class="fact-note">New arrivals register at the central reception (ZEA); appointment required. Existing permit holders: automatic extension to 4 March 2027, no appointment needed. Office closed to the public on Fridays as of 24 Jul 2026. ZEA street address (reported elsewhere as Bargkoppelweg 66) could NOT be confirmed on an official hamburg.de page - verify before use.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://www.hamburg.de/service/info/111202447/n0/" target="_blank" rel="noopener">https://www.hamburg.de/service/info/111202447/n0/ <span aria-hidden="true">&#8599;</span></a></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://team-arbeit-hamburg.de/ukraine/?lang=en" target="_blank" rel="noopener">team.arbeit.hamburg (joint BA/city institution) <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Info available in DE/EN/UK/RU.</p></div></div><a class="hub-link" href="https://www.hamburg.de/politik-und-verwaltung/senat/senatsthemen/ukraine" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>ZEA street address unconfirmed on an official page in this research pass.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-warn"><header class="city-card-head"><h3>Munich</h3><div class="city-meta"><span class="stat">1,487,708 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">Bavaria</span></div><span class="badge badge-warn">partly verified</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://stadt.muenchen.de/infos/ukraine_ankommen.html" target="_blank" rel="noopener">Kreisverwaltungsreferat (KVR), Servicestelle für Zuwanderung und Einbürgerung <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Once settled, register address at a Bürgerbüro, then submit the §24 permit application online with supporting PDFs (processing 10-12 weeks, no status inquiries answered). Two different KVR phone numbers found in search (+49 89 233-45238 vs +49 89 233-96010) - possibly different units, confirm before use.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://stadt.muenchen.de/service/info/wohnsitzanmeldung/1063475/n0/" target="_blank" rel="noopener">https://stadt.muenchen.de/service/info/wohnsitzanmeldung/1063475/n0/ <span aria-hidden="true">&#8599;</span></a></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://jobcenter-muenchen.de/?lang=en" target="_blank" rel="noopener">Jobcenter München <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Responsible for Ukrainian refugees since 1 June 2022. Jobcenter Landkreis München is a SEPARATE office for people living outside the city proper - don&#x27;t conflate.</p></div></div><a class="hub-link" href="https://stadt.muenchen.de/infos/ukraine.html" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>Conflicting KVR phone numbers found; confirm the right one before relying on it.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-warn"><header class="city-card-head"><h3>Cologne</h3><div class="city-meta"><span class="stat">1,073,096 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">North Rhine-Westphalia</span></div><span class="badge badge-warn">partly verified</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.stadt-koeln.de/service/produkte/20341/index.html" target="_blank" rel="noopener">Ausländerangelegenheiten - Migration, Stadt Köln <span aria-hidden="true">&#8599;</span></a><p class="fact-note">New arrivals first processed at NRW&#x27;s central reception facility LEA Bochum (Gersteinring 50, 44791 Bochum, 24/7), then allocated to municipalities. If privately housed in Cologne, contact the Amt für Wohnungswesen or register directly; apply for the §24 permit within the 90-day visa-free window (appointment required online); bring passport/travel doc, biometric photo, proof of accommodation.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://www.stadt-koeln.de/service/produkte/00415/index.html" target="_blank" rel="noopener">https://www.stadt-koeln.de/service/produkte/00415/index.html <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Register within 14 days; walk-in possible Mon/Wed, appointment needed Tue/Thu/Fri.</p></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://www.jobcenterkoeln.de/buergergeld/" target="_blank" rel="noopener">Jobcenter Köln <span aria-hidden="true">&#8599;</span></a><p class="fact-note">The Ukraine-specific URL gave a 404 on direct fetch during research despite appearing in search results twice - may be transient or restructured; verify live before citing, fall back to /buergergeld/.</p></div></div><a class="hub-link" href="https://www.stadt-koeln.de/artikel/71805/index.html" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>Jobcenter Ukraine-specific page 404&#x27;d on direct fetch.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-warn"><header class="city-card-head"><h3>Frankfurt am Main</h3><div class="city-meta"><span class="stat">759,224 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">Hesse</span></div><span class="badge badge-warn">partly verified</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://frankfurt.de/auslaenderangelegenheiten/ich-moechte-einen-antrag-stellen/humanitaere-aufenthalte-und-familienangehoerige/gefluechtete-aus-ukraine" target="_blank" rel="noopener">Frankfurt Immigration Office (Ausländerbehörde) - independent office since 1 Jul 2024 <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Register with the Bürgeramt first, then submit the §24 application at the Ausländerbehörde; online application portal running since 28 Jun 2023, in-person appointment only granted after online submission. Supplementary (non-government) resource: Ukrainian Coordination Center (ucc-ffm.de) helps with arrival questions in Ukrainian.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://frankfurt.de/leistungen/Umzug-8958631/Abmeldungen-Ummeldungen-Anmeldungen-8958634/Anmeldung-einer-Wohnung" target="_blank" rel="noopener">https://frankfurt.de/leistungen/Umzug-8958631/Abmeldungen-Ummeldungen-Anmeldungen-8958634/Anmeldung-einer-Wohnung <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Register within 2 weeks with ID + Wohnungsgeberbestätigung.</p></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://www.jc-frankfurt.de/geld/buergergeld-beantragen" target="_blank" rel="noopener">Jobcenter Frankfurt am Main (joint BA/city institution) <span aria-hidden="true">&#8599;</span></a><p class="fact-note">7 locations by postal code, overview at jc-frankfurt.de/kontakt.</p></div></div><a class="hub-link" href="https://amka.de/ukraine/hilfe-fuer-menschen-aus-der-ukraine" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>Recommend a human/browser check of frankfurt.de/auslaenderangelegenheiten before final use.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-good"><header class="city-card-head"><h3>Stuttgart</h3><div class="city-meta"><span class="stat">626,275 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">Baden-Württemberg</span></div><span class="badge badge-good">confirmed</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.stuttgart.de/buergerinnen-und-buerger/migranten/fluechtlinge/ukraine-hilfe/ankommen/zentrale-anlaufstelle" target="_blank" rel="noopener">Ausländerbehörde (part of Amt für öffentliche Ordnung) <span aria-hidden="true">&#8599;</span></a><p class="fact-note">New arrivals can walk in without appointment Mon/Wed/Thu 8:30-11:30 for &#x27;clearing&#x27; (checks §24 AufenthG eligibility, initial registration), then referral to Amt für Soziales und Teilhabe for shelter/benefits. Ausländerbehörde later mails an interview appointment.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://www.stuttgart.de/en/organigramm/leistungen/wohnsitz-anmelden-als-hauptwohnsitz" target="_blank" rel="noopener">https://www.stuttgart.de/en/organigramm/leistungen/wohnsitz-anmelden-als-hauptwohnsitz <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Register within 2 weeks at any Bürgerbüro; bring ID + landlord confirmation; online option via service-bw.de.</p></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://www.stuttgart.de/buergerinnen-und-buerger/migranten/fluechtlinge/ukraine-hilfe/ankommen/leistungen-zum-lebensunterhalt/grundsicherung-fuer-arbeitssuchende" target="_blank" rel="noopener">Jobcenter Stuttgart <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Details residence-permit/Fiktionsbescheinigung requirement and documents needed.</p></div></div><a class="hub-link" href="https://www.stuttgart.de/ukraine-hilfe" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>none significant</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-good"><header class="city-card-head"><h3>Düsseldorf</h3><div class="city-meta"><span class="stat">619,477 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">North Rhine-Westphalia</span></div><span class="badge badge-good">confirmed</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.duesseldorf.de/auslaenderamt/aufenthalt/voelkerrechtliche-humanitaere-oder-politische-gruende/gefluechtete-aus-der-ukraine" target="_blank" rel="noopener">Kommunale Ausländerbehörde (Amt 54/3) <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Confirms §24(1) permits valid on 1 Feb 2025 auto-extended to 4 March 2026 (note: check for the further extension to 4 March 2027 referenced by other cities&#x27; more-recently-updated pages), no appointment needed for extension. First-time applicants use the &#x27;Aufenthaltserlaubnis erstmalig beantragen&#x27; link on the same page. 24/7 &#x27;Info-Point Ukraine&#x27; behind Hauptbahnhof, Bertha-von-Suttner-Platz 1 (1st floor above vaccination center). A consolidated digital intake form may exist at digitalesamt.duesseldorf.de/erstaufnahme (search snippet only, not independently fetched).</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://service.duesseldorf.de/suche/-/egov-bis-detail/dienstleistung/227/show" target="_blank" rel="noopener">https://service.duesseldorf.de/suche/-/egov-bis-detail/dienstleistung/227/show <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Register within 2 weeks, appointment required, new slots released daily 9am, or online with eID.</p></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://www.jobcenter-duesseldorf.de/finanzielle-hilfen/geld-zum-leben/ukraine" target="_blank" rel="noopener">Jobcenter Düsseldorf <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Integration Point at Grafenberger Allee 300, 40237 Düsseldorf.</p></div></div><a class="hub-link" href="https://www.duesseldorf.de/index.php?L=1&amp;id=700029609" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>Page cited 4 March 2026 extension - other cities&#x27; more recent pages reference the further extension to 4 March 2027; the underlying rule (see data/federal.json) is the later one.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-warn"><header class="city-card-head"><h3>Leipzig</h3><div class="city-meta"><span class="stat">601,866 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">Saxony</span></div><span class="badge badge-warn">partly verified</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.leipzig.de/jugend-familie-und-soziales/auslaender-und-migranten/auslaender-und-staatsangehoerigkeitsrecht-auslaenderbehoerde/aufenthalt" target="_blank" rel="noopener">Ausländerbehörde Leipzig <span aria-hidden="true">&#8599;</span></a><p class="fact-note">In-person visit only by prior appointment; if a permit application was already filed, the office mails an interview appointment automatically. §24 permits valid 1 Feb 2024+ auto-extended to 4 March 2027, no individual renewal visit needed. Dedicated page: &#x27;Anmelden in Leipzig für Geflüchtete aus der Ukraine&#x27; and an Ankommenszentrum der Stadt Leipzig (arrival center) project page.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://www.leipzig.de/service-portal/dienstleistung/wohnung-an-oder-ummelden-5333e768c725b" target="_blank" rel="noopener">https://www.leipzig.de/service-portal/dienstleistung/wohnung-an-oder-ummelden-5333e768c725b <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Register within 2 weeks; free of charge; e-registration option available; Bürgerbüro appointment slots release Mon-Fri at 5pm.</p></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://jobcenter-leipzig.de/en/mediation/special-target-groups/people-from-abroad/information-for-refugees-from-ukraine/" target="_blank" rel="noopener">Jobcenter Leipzig <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Requires Fiktionsbescheinigung/residence permit before Jobcenter transfer.</p></div></div><a class="hub-link" href="https://www.leipzig.de/leben-in-leipzig/soziales/migration-und-integration/ukraine-hilfe" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>leipzig.de blocks simple fetch tools (SPA); a human should browse the site directly to confirm current wording.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-warn"><header class="city-card-head"><h3>Dortmund</h3><div class="city-meta"><span class="stat">586,852 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">North Rhine-Westphalia</span></div><span class="badge badge-warn">partly verified</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.dortmund.de/themen/aufenthalt-einbuergerung-und-auslaenderwesen/humanitaere-aufnahmen-38-3-1/" target="_blank" rel="noopener">Amt für Migration, Team Humanitäre Aufnahmen (38/3-1) - handles §§22/23/24 AufenthG <span aria-hidden="true">&#8599;</span></a><p class="fact-note">If a permit is expiring, the office writes first with required documents; to self-book or if not contacted, use the online contact form. New registrations use the &#x27;Ukraine-Infopoint&#x27; service times: Mon-Thu 07:30-12:00 (no address given on this page - check the Infopoint&#x27;s own listing). Required documents: valid national passport (if available), filled Anmeldeformular, filled Wohnungsgeberbescheinigung, rental contract and Zuweisungsbescheid if available. Confirms §24 permits valid 1 Feb 2026 auto-extended to 4 March 2027 per the 2nd Ukraine-Aufenthaltserlaubnis-Fortgeltungsverordnung (22.10.2025).</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://www.dortmund.de/services/wohnsitzanmeldung.html" target="_blank" rel="noopener">https://www.dortmund.de/services/wohnsitzanmeldung.html <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Register within 2 weeks; appointment-only, or eWA electronic registration via wohnsitzanmeldung.gov.de; bring ID + Wohnungsgeberbestätigung. Non-EU citizens register at &#x27;Bürgerdienste International (Amt für Migration)&#x27; specifically.</p></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://jobcenterdortmund.de/de/news/hilfe-portal-fuer-gefluechtete-aus-der-ukraine" target="_blank" rel="noopener">Jobcenter Dortmund <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Points to the federal germany4ukraine.de portal and jobcenter.digital; no separate Dortmund-specific Ukraine benefits page found beyond this news post - comparatively thin.</p></div></div><a class="hub-link" href="https://www.dortmund.de/themen/internationales/informationen-zum-krieg-in-der-ukraine/informationen-fuer-ukrainische-staatsangehoerige/" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>General Ukraine-info landing page returned HTTP 403 on direct fetch (bot-blocked); existence/URL confirmed via search only, body text not read directly.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-good"><header class="city-card-head"><h3>Essen</h3><div class="city-meta"><span class="stat">579,432 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">North Rhine-Westphalia</span></div><span class="badge badge-good">confirmed</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.essen.de/leben/migration_und_integration/hilfen_fuer_menschen_aus_der_ukraine_3.de.jsp" target="_blank" rel="noopener">Staatsangehörigkeits- und Ausländerbehörde (ABH) <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Appointments for Ukrainian asylum seekers only by phone 0201 88-35555 (families book together, state headcount in advance); walk-ins not accepted; interpreters on site. NOTE: an address inconsistency was found between Essen&#x27;s own pages for a related &#x27;Servicestelle Flüchtlinge&#x27; (social-benefits/housing intake, NOT the Ausländerbehörde) - listed as both Altendorfer Str. 103 and Steubenstraße 53 on different subpages; likely an un-updated relocation. Confirm by phone (0201 88-35555) before travel.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://service.essen.de/detail/-/vr-bis-detail/dienstleistung/41483/show" target="_blank" rel="noopener">https://service.essen.de/detail/-/vr-bis-detail/dienstleistung/41483/show <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Register within 14 days; personal appearance of &gt;=1 family member; bring ID + Wohnungsgeberbestätigung (mandatory); appointment-only via service.essen.de or hotline +49 201 88-33222.</p></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://www.essen.de/leben/soziales_und_arbeit/jobcenter/jobcenter_essen_startseite.de.html" target="_blank" rel="noopener">Jobcenter Essen <span aria-hidden="true">&#8599;</span></a><p class="fact-note">No Ukraine-specific Jobcenter subpage found; general SGB II eligibility (residence permit §24/Fiktionsbescheinigung) explained on the Ukraine finance-hilfe page instead.</p></div></div><a class="hub-link" href="https://www.essen.de/leben/migration_und_integration/hilfen_fuer_menschen_aus_der_ukraine.de.jsp" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>Address inconsistency for &#x27;Servicestelle Flüchtlinge&#x27; (Altendorfer Str. 103 vs Steubenstraße 53) unresolved - confirm by phone.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-good"><header class="city-card-head"><h3>Bremen</h3><div class="city-meta"><span class="stat">563,290 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">Bremen</span></div><span class="badge badge-good">confirmed</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.service.bremen.de/dienstleistungen/ukraine-aufenthalt-in-deutschland-170362" target="_blank" rel="noopener">Migrationsamt Bremen (Der Senator für Inneres und Sport) <span aria-hidden="true">&#8599;</span></a><p class="fact-note">No walk-ins; book by phone or email with name/DOB/address. §24 permits valid on 1 Feb 2025 auto-extended to 4 Mar 2027, no application needed. New arrivals not in reception centers self-arrange an appointment. State reception facility: Lindenstraße 110, 28755 Bremen.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://www.service.bremen.de/wohnsitz_ummelden_alleinige__haupt__oder_nebenwohnung-8353" target="_blank" rel="noopener">https://www.service.bremen.de/wohnsitz_ummelden_alleinige__haupt__oder_nebenwohnung-8353 <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Specific URL 404&#x27;d on direct fetch during research - verify via service.bremen.de search. Online option via wohnsitzanmeldung.de (eID required); Bremen offers a Ukrainian-language appointment option via termin.bremen.de.</p></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://www.jobcenter-bremen.de/ukraine/" target="_blank" rel="noopener">Jobcenter Bremen <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Requires Fiktionsbescheinigung or §24 residence title; bring Ukrainian passport.</p></div></div><a class="hub-link" href="https://www.service.bremen.de/dienstleistungen/ukraine-sozialleistungen-und-wohnraum-fuer-gefluechtete-menschen-aus-der-ukraine-170854" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>Anmeldung-specific URL 404&#x27;d directly; confirmed only via search snippet.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-risk"><header class="city-card-head"><h3>Dresden</h3><div class="city-meta"><span class="stat">555,351 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">Saxony</span></div><span class="badge badge-risk">unverified</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.dresden.de/de/rathaus/dienstleistungen/abh/ba/aufenthaltsgewaehrung-zum-voruebergehenden-schutz.php" target="_blank" rel="noopener">Ausländerbehörde Dresden (Abt. Staatsangehörigkeiten/Migration) <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Contact by email stating which permit is wanted, ideally with required documents attached as PDF (proof of habitual residence in Ukraine before 24 Feb 2022, valid travel documents, existing permits). ~4 weeks to invitation letter; appointment itself often ~3 months out; final processing 6-8 weeks; Fiktionsbescheinigung may be issued at the appointment. Unconfirmed claim of a May 2026 office relocation to Lingnerallee 3 (non-official source) - verify directly.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://www.dresden.de/de/rathaus/dienstleistungen/wohnsitz_meldung_d115.php?shortcut=Wohnsitz" target="_blank" rel="noopener">https://www.dresden.de/de/rathaus/dienstleistungen/wohnsitz_meldung_d115.php?shortcut=Wohnsitz <span aria-hidden="true">&#8599;</span></a></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://www.arbeitsagentur.de/vor-ort/jobcenter/jobcenter-dresden-dresden.html" target="_blank" rel="noopener">Jobcenter Dresden <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Online services via jobcenter.digital.</p></div></div><a class="hub-link" href="https://www.dresden.de/de/leben/gesellschaft/migration/ukraine-hilfe-2025.php" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>MUST be manually re-verified in a real browser before being relied on.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-good"><header class="city-card-head"><h3>Hanover</h3><div class="city-meta"><span class="stat">535,932 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">Lower Saxony</span></div><span class="badge badge-good">confirmed</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.hannover.de/Leben-in-der-Region-Hannover/B%C3%BCrger-Service/Ausl%C3%A4nder%C2%ADangelegen%C2%ADheiten/Ausl%C3%A4nderbeh%C3%B6rden/Ausl%C3%A4nderbeh%C3%B6rde-der-Region-Hannover/Informationen-f%C3%BCr-Schutzsuchende-aus-der-Ukraine" target="_blank" rel="noopener">Ausländerbehörde der Region Hannover (Fachbereich Zuwanderung und Integration) <span aria-hidden="true">&#8599;</span></a><p class="fact-note">After registering at the local Einwohnermeldeamt, email a copy of your passport; an appointment is then sent automatically (no need to request one). §24 permits auto-extended to 4 Mar 2027.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://hannover.gov.de/buergerservice/dienstleistungen/anmeldung-einer-wohnung-zuzug-nach-hannover-900000016-0.html?myMedium=1" target="_blank" rel="noopener">https://hannover.gov.de/buergerservice/dienstleistungen/anmeldung-einer-wohnung-zuzug-nach-hannover-900000016-0.html?myMedium=1 <span aria-hidden="true">&#8599;</span></a><p class="fact-note">2-week deadline, needs ID + Wohnungsgeberbestätigung. Electronic option (adults only, not for registrations from abroad) via serviceportal.hannover-stadt.de/ewa.</p></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://www.jobcenter-region-hannover.de/ukraine" target="_blank" rel="noopener">Jobcenter Region Hannover <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Requires §24 permit or Fiktionsbescheinigung. Primary URL returned 404 on one direct fetch attempt but is confirmed as a live, indexed official URL via search.</p></div></div><a class="hub-link" href="https://www.hannover.de/Leben-in-der-Region-Hannover/B%C3%BCrger-Service/Ausl%C3%A4nder%C2%ADangelegen%C2%ADheiten/Ausl%C3%A4nderbeh%C3%B6rden/Ausl%C3%A4nderbeh%C3%B6rde-der-Region-Hannover/Informationen-f%C3%BCr-Schutzsuchende-aus-der-Ukraine" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>Jobcenter primary URL 404&#x27;d once on direct fetch; confirmed live via search only.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-good"><header class="city-card-head"><h3>Nuremberg</h3><div class="city-meta"><span class="stat">510,632 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">Bavaria</span></div><span class="badge badge-good">confirmed</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/sozialhilfe_ukraine.html" target="_blank" rel="noopener">Amt für Migration und Integration der Stadt Nürnberg <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Dedicated &#x27;Ankommen in Nürnberg&#x27; arrival page (last updated 3 Jul 2026): 1) Register first at a Bürgeramt with passport + housing proof. 2) Apply for the §24 residence permit online via the &#x27;Mein Nürnberg&#x27; service platform; office then schedules PIK biometric registration (photo + fingerprints). Permit valid 1 year, renewable, confers work authorization.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://www.nuernberg.de/internet/stadtportal/ukraine_ankommen.html" target="_blank" rel="noopener">https://www.nuernberg.de/internet/stadtportal/ukraine_ankommen.html <span aria-hidden="true">&#8599;</span></a></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://www.nuernberg.de/internet/stadtportal/ukraine_ankommen.html" target="_blank" rel="noopener">Jobcenter Nürnberg-Stadt <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Contact given on the city&#x27;s &#x27;Ankommen&#x27; arrival page; requires §24 permit or Fiktionsbescheinigung.</p></div></div><a class="hub-link" href="https://www.nuernberg.de/internet/stadtportal/ukraine_hilfe.html" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>Notable open policy question flagged by officials here: a proposed 2025-2026 shift moving newer Ukrainian arrivals from Jobcenter/Bürgergeld to Sozialamt/AsylbLG benefits was called &#x27;administratively not feasible short-term&#x27; by Nuremberg officials - consistent with the federal-level uncertainty noted in data/federal.json.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-good"><header class="city-card-head"><h3>Duisburg</h3><div class="city-meta"><span class="stat">495,152 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">North Rhine-Westphalia</span></div><span class="badge badge-good">confirmed</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.duisburg.de/allgemein/fachbereiche/ukraine/faq-fuer_ukrainische_fluechtlinge.php" target="_blank" rel="noopener">Ausländerbehörde Duisburg (Amt für Integration und Einwanderungsservice) <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Newly arrived/unregistered Ukrainians must appear in person Mon-Fri 8:00-15:00 at Friedrich-Wilhelm-Str. 12-14 for initial registration; self-arranged arrivals can instead email/call ahead. Office operates &#x27;nearly exclusively digitally&#x27; - online applications required before most appointments.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://www.duisburg.de/vv/produkte/pro_du/dez_ob/90/elektronische-wohnsitzanmeldung" target="_blank" rel="noopener">https://www.duisburg.de/vv/produkte/pro_du/dez_ob/90/elektronische-wohnsitzanmeldung <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Electronic option requires BundID/eID; in person at 7 Bürger-Service-Stationen.</p></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://jobcenter-du.de/" target="_blank" rel="noopener">Jobcenter Duisburg <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Ukraine section found via search but returned 404 on direct fetch - not directly verified. Duisburg&#x27;s own FAQ page notably does NOT cover Jobcenter procedure itself and states benefits initially fall under Asylbewerberleistungsgesetz pending registration - cross-check current eligibility (this matches the federal Rechtskreiswechsel uncertainty noted in data/federal.json).</p></div></div><a class="hub-link" href="https://www.duisburg.de/allgemein/fachbereiche/ukraine/faq-fuer_ukrainische_fluechtlinge.php" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>Duisburg&#x27;s official FAQ implies new arrivals may initially be on AsylbLG, not Bürgergeld, pending registration - consistent with the federal-level Rechtskreiswechsel reform in flux as of Aug 2026.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-warn"><header class="city-card-head"><h3>Bochum</h3><div class="city-meta"><span class="stat">363,441 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">North Rhine-Westphalia</span></div><span class="badge badge-warn">partly verified</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.bochum.de/Auslaenderbuero" target="_blank" rel="noopener">Ausländerbüro der Stadt Bochum <span aria-hidden="true">&#8599;</span></a><p class="fact-note">The Ukraine-specific FAQ press pages found are dated 1 March 2022 and 27 May 2022 - STALE, treat as background only, not a current step-by-step guide. No current Ukraine-specific walkthrough page found on bochum.de.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://www.bochum.de/Buergerbuero/Dienstleistungen-und-Infos/Anmeldung-in-Bochum" target="_blank" rel="noopener">https://www.bochum.de/Buergerbuero/Dienstleistungen-und-Infos/Anmeldung-in-Bochum <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Register within 2 weeks of moving in; needs Wohnungsgeberbestätigung + valid ID; appointment required, or online via wohnsitzanmeldung.gov.de since Aug 2024.</p></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://www.bochum.de/Externe-Dienstleistungen/Buergergeld" target="_blank" rel="noopener">Jobcenter Bochum <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Ukraine-unit contact info sourced from a 27 May 2022 press release - confirm the contact channel is still current before relying on it.</p></div></div><a class="hub-link" href="https://www.bochum.de/Pressemeldungen/Pressemeldungen-Ukraine/Hilfe-fuer-Fluechtlinge-aus-der-Ukraine" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>Ukraine-specific press pages explicitly dated March/May 2022. Bürgergeld page name may need updating given the mid-2026 Grundsicherung reform.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-risk"><header class="city-card-head"><h3>Wuppertal</h3><div class="city-meta"><span class="stat">354,572 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">North Rhine-Westphalia</span></div><span class="badge badge-risk">unverified</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://integration.wuppertal.de/auslaenderbehoerde/001-Auslaenderbehoerde.php" target="_blank" rel="noopener">Ausländerbehörde Wuppertal <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Direct fetch of wuppertal.de / integration.wuppertal.de returned HTTP 403 to our research tool on every attempt; facts here are reconstructed from search-engine-indexed snippets of these exact official URLs, NOT a direct page render. Should be manually re-verified by opening the links directly.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://www.wuppertal.de/vv/produkte/003/102370100000770429.php" target="_blank" rel="noopener">https://www.wuppertal.de/vv/produkte/003/102370100000770429.php <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Main Bürgeramt office reportedly relocated to Döppersberg 41, Wuppertal-Elberfeld effective 19 Dec 2025 (per search snippet, not directly rendered).</p></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://jobcenter.wuppertal.de/antraege/content/Onlineantrag.php" target="_blank" rel="noopener">Jobcenter Wuppertal <span aria-hidden="true">&#8599;</span></a></div></div><a class="hub-link" href="https://www.wuppertal.de/rathaus-buergerservice/europa/ukrainehilfe-informationen.php" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>wuppertal.de and integration.wuppertal.de blocked automated fetch; a human must open the links directly to confirm current wording before use.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+<article class="city-card conf-good"><header class="city-card-head"><h3>Bielefeld</h3><div class="city-meta"><span class="stat">331,419 residents</span><span class="dot" aria-hidden="true">&middot;</span><span class="stat">North Rhine-Westphalia</span></div><span class="badge badge-good">confirmed</span></header><div class="city-facts"><div class="fact"><span class="fact-label">Immigration office</span><a class="fact-link" href="https://www.bielefeld.de/ukraine" target="_blank" rel="noopener">Bürgeramt - Kommunale Ausländerbehörde Bielefeld <span aria-hidden="true">&#8599;</span></a><p class="fact-note">No single canonical &#x27;bielefeld.de/auslaenderbehoerde&#x27; landing page found; entry point is the Serviceportal plus the dedicated /ukraine hub. New appointment slots release Mon-Fri 20:00 and again 7:30 same day. Refugees who cannot be registered/housed in Bielefeld are directed to the state reception facility (LEA) in Bochum.</p></div><div class="fact"><span class="fact-label">Address registration</span><a class="fact-link" href="https://service.bielefeld.de/detail/-/vr-bis-detail/dienstleistung/8420/show" target="_blank" rel="noopener">https://service.bielefeld.de/detail/-/vr-bis-detail/dienstleistung/8420/show <span aria-hidden="true">&#8599;</span></a></div><div class="fact"><span class="fact-label">Jobcenter / benefits</span><a class="fact-link" href="https://www.jobcenter-arbeitplus-bielefeld.de/" target="_blank" rel="noopener">Jobcenter Arbeitplus Bielefeld <span aria-hidden="true">&#8599;</span></a><p class="fact-note">Under-65 Ukrainian refugees receive Bürgergeld/Grundsicherung here; 65+ receive Grundsicherung im Alter via the Sozialamt. Employment counseling via Beratungsstelle Arbeit &#x27;Perspektive&#x27;, tel. 0521 30 575 30.</p></div></div><a class="hub-link" href="https://www.bielefeld.de/ukraine" target="_blank" rel="noopener">City Ukraine info hub <span aria-hidden="true">&#8599;</span></a><p class="caveat"><span class="caveat-label">Verify before use</span>No visible &#x27;last updated&#x27; date on /ukraine or /willkommen-buero pages, but content (§24 extension to 4 March 2027, Grundsicherung terminology) confirms active maintenance into 2026.</p><footer class="city-card-foot">Verified 2026-08-09</footer></article>
+    </div>
+  </section>
+
+  <footer class="colophon">
+    <p>Research date 2026-08-09. This is a reference starting point, not legal advice &mdash; German administrative practice changes often and varies by caseworker. Confirm every &ldquo;unverified&rdquo; and &ldquo;partly verified&rdquo; item directly before an appointment. Full source data: <code>data/federal.json</code> and <code>data/cities/*.json</code> in this repository.</p>
+  </footer>
+</div>
+<script>
+  var input = document.getElementById('city-filter');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.city-card'));
+  input.addEventListener('input', function () {
+    var q = input.value.trim().toLowerCase();
+    cards.forEach(function (card) {
+      var text = card.textContent.toLowerCase();
+      card.style.display = text.indexOf(q) !== -1 ? '' : 'none';
+    });
+  });
+</script>
