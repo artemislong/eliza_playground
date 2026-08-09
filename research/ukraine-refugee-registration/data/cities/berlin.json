@@ -1,0 +1,33 @@
+{
+  "city": "Berlin",
+  "state": "Berlin",
+  "population": 3677472,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Landesamt für Einwanderung (LEA) Berlin",
+    "url": "https://www.berlin.de/ukraine/ankommen/aufenthaltserlaubnis-online-antrag/",
+    "extension_url": "https://service.berlin.de/dienstleistung/350748/",
+    "arrival_center": "Ankunftszentrum, Oranienburger Str. 285, 13437 Berlin (Reinickendorf), open 24/7 (best 08:00-16:00), Info-Point in Building 22",
+    "notes": "New arrivals report to the Ankunftszentrum with passport; apply online with LEA for the §24 permit and receive a Fiktionsbescheinigung meanwhile.",
+    "official_domain": true
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://service.berlin.de/dienstleistung/120686/",
+    "booking": "https://service.berlin.de/terminvereinbarung/",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Decentralized - each of Berlin's 12 boroughs runs its own Jobcenter (e.g. Jobcenter Mitte, Neukölln, Treptow-Köpenick)",
+    "url": "https://www.berlin.de/ukraine/ankommen/sozialleistungen-beantragen/",
+    "notes": "No single citywide Jobcenter page - route by residential address/borough.",
+    "official_domain": true
+  },
+  "city_ukraine_info_page": "https://www.berlin.de/ukraine/",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 1",
+    "confidence": "high - page content references Jan 2026 figures, reads current",
+    "caveats": "Jobcenter is decentralized by borough, not one office - must route by residential address."
+  }
+}

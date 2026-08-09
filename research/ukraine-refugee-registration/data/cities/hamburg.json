@@ -1,0 +1,34 @@
+{
+  "city": "Hamburg",
+  "state": "Hamburg",
+  "population": 1906411,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Amt für Migration",
+    "url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/ukraine-amt-fuer-migration-91824",
+    "overview_url": "https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-inneres-und-sport/aemter/amt-fuer-migration",
+    "notes": "New arrivals register at the central reception (ZEA); appointment required. Existing permit holders: automatic extension to 4 March 2027, no appointment needed. Office closed to the public on Fridays as of 24 Jul 2026. ZEA street address (reported elsewhere as Bargkoppelweg 66) could NOT be confirmed on an official hamburg.de page - verify before use.",
+    "official_domain": true
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://www.hamburg.de/service/info/111202447/n0/",
+    "booking": "https://driveport.de/termine/?MA=1 or phone 115",
+    "last_updated_on_page": "2026-08-08",
+    "fetch_status": "directly fetched, very current",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "team.arbeit.hamburg (joint BA/city institution)",
+    "url": "https://team-arbeit-hamburg.de/ukraine/?lang=en",
+    "notes": "Info available in DE/EN/UK/RU.",
+    "official_domain": true
+  },
+  "city_ukraine_info_page": "https://www.hamburg.de/politik-und-verwaltung/senat/senatsthemen/ukraine",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 1",
+    "confidence": "high - Anmeldung page shows explicit 08.08.2026 last-update stamp",
+    "caveats": "ZEA street address unconfirmed on an official page in this research pass."
+  }
+}

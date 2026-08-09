@@ -1,0 +1,36 @@
+{
+  "city": "Cologne",
+  "state": "North Rhine-Westphalia",
+  "population": 1073096,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Ausländerangelegenheiten - Migration, Stadt Köln",
+    "url": "https://www.stadt-koeln.de/service/produkte/20341/index.html",
+    "overview_url": "https://www.stadt-koeln.de/leben-in-koeln/soziales/auslaenderamt/index.html",
+    "address": "Dillenburger Straße 56-66, 51105 Köln",
+    "phone": "0221/221-29758",
+    "notes": "New arrivals first processed at NRW's central reception facility LEA Bochum (Gersteinring 50, 44791 Bochum, 24/7), then allocated to municipalities. If privately housed in Cologne, contact the Amt für Wohnungswesen or register directly; apply for the §24 permit within the 90-day visa-free window (appointment required online); bring passport/travel doc, biometric photo, proof of accommodation.",
+    "official_domain": true
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://www.stadt-koeln.de/service/produkte/00415/index.html",
+    "booking": "https://www.stadt-koeln.de/artikel/06415/index.html (terminator.koeln)",
+    "notes": "Register within 14 days; walk-in possible Mon/Wed, appointment needed Tue/Thu/Fri.",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Köln",
+    "url": "https://www.jobcenterkoeln.de/buergergeld/",
+    "ukraine_url_unverified": "https://www.jobcenterkoeln.de/ukraine-geld/",
+    "notes": "The Ukraine-specific URL gave a 404 on direct fetch during research despite appearing in search results twice - may be transient or restructured; verify live before citing, fall back to /buergergeld/.",
+    "official_domain": true
+  },
+  "city_ukraine_info_page": "https://www.stadt-koeln.de/artikel/71805/index.html",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 1",
+    "confidence": "medium - no last-updated dates found on stadt-koeln.de pages checked",
+    "caveats": "Jobcenter Ukraine-specific page 404'd on direct fetch."
+  }
+}

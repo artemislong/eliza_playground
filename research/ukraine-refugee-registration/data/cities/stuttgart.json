@@ -1,0 +1,37 @@
+{
+  "city": "Stuttgart",
+  "state": "Baden-Württemberg",
+  "population": 626275,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Ausländerbehörde (part of Amt für öffentliche Ordnung)",
+    "url": "https://www.stuttgart.de/buergerinnen-und-buerger/migranten/fluechtlinge/ukraine-hilfe/ankommen/zentrale-anlaufstelle",
+    "address": "Eberhardstr. 39, 70173 Stuttgart",
+    "notes": "New arrivals can walk in without appointment Mon/Wed/Thu 8:30-11:30 for 'clearing' (checks §24 AufenthG eligibility, initial registration), then referral to Amt für Soziales und Teilhabe for shelter/benefits. Ausländerbehörde later mails an interview appointment.",
+    "official_domain": true,
+    "last_updated_on_page": "2024-10-29",
+    "fetch_status": "directly fetched and confirmed"
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://www.stuttgart.de/en/organigramm/leistungen/wohnsitz-anmelden-als-hauptwohnsitz",
+    "alt_url": "https://welcome.stuttgart.de/en/ankommen/anmelden",
+    "notes": "Register within 2 weeks at any Bürgerbüro; bring ID + landlord confirmation; online option via service-bw.de.",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Stuttgart",
+    "url": "https://www.stuttgart.de/buergerinnen-und-buerger/migranten/fluechtlinge/ukraine-hilfe/ankommen/leistungen-zum-lebensunterhalt/grundsicherung-fuer-arbeitssuchende",
+    "notes": "Details residence-permit/Fiktionsbescheinigung requirement and documents needed.",
+    "official_domain": true,
+    "last_updated_on_page": "2026-07-14",
+    "fetch_status": "directly fetched and confirmed, current"
+  },
+  "city_ukraine_info_page": "https://www.stuttgart.de/ukraine-hilfe",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 2",
+    "confidence": "high - directly fetched, dated pages (2024/2026 Stand)",
+    "caveats": "none significant"
+  }
+}

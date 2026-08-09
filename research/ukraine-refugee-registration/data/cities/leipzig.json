@@ -1,0 +1,37 @@
+{
+  "city": "Leipzig",
+  "state": "Saxony",
+  "population": 601866,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Ausländerbehörde Leipzig",
+    "url": "https://www.leipzig.de/jugend-familie-und-soziales/auslaender-und-migranten/auslaender-und-staatsangehoerigkeitsrecht-auslaenderbehoerde/aufenthalt",
+    "address": "Prager Straße 126-128, 04317 Leipzig (Technisches Rathaus, House B, entrance Prager Str. 128/B.I)",
+    "phone": "0341 123-3310",
+    "notes": "In-person visit only by prior appointment; if a permit application was already filed, the office mails an interview appointment automatically. §24 permits valid 1 Feb 2024+ auto-extended to 4 March 2027, no individual renewal visit needed. Dedicated page: 'Anmelden in Leipzig für Geflüchtete aus der Ukraine' and an Ankommenszentrum der Stadt Leipzig (arrival center) project page.",
+    "dedicated_ukraine_registration_page": "https://www.leipzig.de/jugend-familie-und-soziales/auslaender-und-migranten/migration-und-integration/ukraine-hilfe/anmelden-in-leipzig",
+    "official_domain": true,
+    "fetch_status": "leipzig.de is a JS-rendered SPA - direct fetch only returns navigation, not article text. Facts here come from search-engine snippets of these exact URLs, NOT a directly-read page. Office name/address/URLs still correct official sources; treat process wording as secondhand."
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://www.leipzig.de/service-portal/dienstleistung/wohnung-an-oder-ummelden-5333e768c725b",
+    "notes": "Register within 2 weeks; free of charge; e-registration option available; Bürgerbüro appointment slots release Mon-Fri at 5pm.",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Leipzig",
+    "url": "https://jobcenter-leipzig.de/en/mediation/special-target-groups/people-from-abroad/information-for-refugees-from-ukraine/",
+    "address": "Georg-Schumann-Str. 150, 04159 Leipzig",
+    "notes": "Requires Fiktionsbescheinigung/residence permit before Jobcenter transfer.",
+    "official_domain": true,
+    "fetch_status": "confirmed reachable (HTTP 200)"
+  },
+  "city_ukraine_info_page": "https://www.leipzig.de/leben-in-leipzig/soziales/migration-und-integration/ukraine-hilfe",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 2",
+    "confidence": "medium - URLs/office details correct but body content not directly fetch-verified (JS-rendered site)",
+    "caveats": "leipzig.de blocks simple fetch tools (SPA); a human should browse the site directly to confirm current wording."
+  }
+}

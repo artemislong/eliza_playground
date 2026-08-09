@@ -1,0 +1,39 @@
+{
+  "city": "Frankfurt am Main",
+  "state": "Hesse",
+  "population": 759224,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Frankfurt Immigration Office (Ausländerbehörde) - independent office since 1 Jul 2024",
+    "url": "https://frankfurt.de/auslaenderangelegenheiten/ich-moechte-einen-antrag-stellen/humanitaere-aufenthalte-und-familienangehoerige/gefluechtete-aus-ukraine",
+    "overview_url": "https://frankfurt.de/auslaenderangelegenheiten",
+    "address": "Rebstöcker Straße 4, 60326 Frankfurt",
+    "phone": "(069) 212 42485",
+    "notes": "Register with the Bürgeramt first, then submit the §24 application at the Ausländerbehörde; online application portal running since 28 Jun 2023, in-person appointment only granted after online submission. Supplementary (non-government) resource: Ukrainian Coordination Center (ucc-ffm.de) helps with arrival questions in Ukrainian.",
+    "official_domain": true,
+    "fetch_status": "blocked (HTTP 403 on all direct WebFetch attempts) - facts from search snippets, corroborated once via amka.de (same office name/phone). Recommend manual browser check before final use."
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://frankfurt.de/leistungen/Umzug-8958631/Abmeldungen-Ummeldungen-Anmeldungen-8958634/Anmeldung-einer-Wohnung",
+    "address": "central Bürgeramt at Zeil 3, walk-in Mon 09-17 & Wed 07:30-13",
+    "booking": "frankfurt.de/buergeraemter/terminservice",
+    "notes": "Register within 2 weeks with ID + Wohnungsgeberbestätigung.",
+    "fetch_status": "blocked (403) - via search snippet only",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Frankfurt am Main (joint BA/city institution)",
+    "url": "https://www.jc-frankfurt.de/geld/buergergeld-beantragen",
+    "notes": "7 locations by postal code, overview at jc-frankfurt.de/kontakt.",
+    "official_domain": true
+  },
+  "city_ukraine_info_page": "https://amka.de/ukraine/hilfe-fuer-menschen-aus-der-ukraine",
+  "city_ukraine_info_page_note": "AmkA = Amt für multikulturelle Angelegenheiten, an official Frankfurt city agency (separate domain from frankfurt.de but government-run).",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 1",
+    "confidence": "medium - all frankfurt.de URLs blocked direct fetch (403); corroborated only via amka.de",
+    "caveats": "Recommend a human/browser check of frankfurt.de/auslaenderangelegenheiten before final use."
+  }
+}

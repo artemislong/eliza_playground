@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "criterion": "German cities with population >= Bielefeld (the baseline/reference city)",
+    "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population (31 Dec 2021 Destatis-derived figures, cross-checked against city-published 2025 figures where available)",
+    "note": "Ranking is stable at this scale even though individual figures shift by 1-2% year to year; re-derive from Destatis (destatis.de) for a production pipeline."
+  },
+  "cities": [
+    {"city": "Berlin", "population": 3677472, "state": "Berlin"},
+    {"city": "Hamburg", "population": 1906411, "state": "Hamburg"},
+    {"city": "Munich", "population": 1487708, "state": "Bavaria"},
+    {"city": "Cologne", "population": 1073096, "state": "North Rhine-Westphalia"},
+    {"city": "Frankfurt am Main", "population": 759224, "state": "Hesse"},
+    {"city": "Stuttgart", "population": 626275, "state": "Baden-Württemberg"},
+    {"city": "Düsseldorf", "population": 619477, "state": "North Rhine-Westphalia"},
+    {"city": "Leipzig", "population": 601866, "state": "Saxony"},
+    {"city": "Dortmund", "population": 586852, "state": "North Rhine-Westphalia"},
+    {"city": "Essen", "population": 579432, "state": "North Rhine-Westphalia"},
+    {"city": "Bremen", "population": 563290, "state": "Bremen"},
+    {"city": "Dresden", "population": 555351, "state": "Saxony"},
+    {"city": "Hanover", "population": 535932, "state": "Lower Saxony"},
+    {"city": "Nuremberg", "population": 510632, "state": "Bavaria"},
+    {"city": "Duisburg", "population": 495152, "state": "North Rhine-Westphalia"},
+    {"city": "Bochum", "population": 363441, "state": "North Rhine-Westphalia"},
+    {"city": "Wuppertal", "population": 354572, "state": "North Rhine-Westphalia"},
+    {"city": "Bielefeld", "population": 334002, "state": "North Rhine-Westphalia", "note": "baseline/reference city"}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "city": "Hanover",
+  "state": "Lower Saxony",
+  "population": 535932,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Ausländerbehörde der Region Hannover (Fachbereich Zuwanderung und Integration)",
+    "note_authority_scope": "This is a REGIONAL authority (Region Hannover), not a city-only office.",
+    "url": "https://www.hannover.de/Leben-in-der-Region-Hannover/B%C3%BCrger-Service/Ausl%C3%A4nder%C2%ADangelegen%C2%ADheiten/Ausl%C3%A4nderbeh%C3%B6rden/Ausl%C3%A4nderbeh%C3%B6rde-der-Region-Hannover/Informationen-f%C3%BCr-Schutzsuchende-aus-der-Ukraine",
+    "email": "ukraine-service@region-hannover.de",
+    "online_applications": "https://region-hannover.gov.de/antraegeauslaenderbehoerde",
+    "phone_hotline": "0511-168-33333 (Mon-Thu 9-16, Fri 9-14)",
+    "notes": "After registering at the local Einwohnermeldeamt, email a copy of your passport; an appointment is then sent automatically (no need to request one). §24 permits auto-extended to 4 Mar 2027.",
+    "official_domain": true,
+    "last_updated_on_page": "2026-02-17",
+    "fetch_status": "directly fetched and confirmed current"
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://hannover.gov.de/buergerservice/dienstleistungen/anmeldung-einer-wohnung-zuzug-nach-hannover-900000016-0.html?myMedium=1",
+    "notes": "2-week deadline, needs ID + Wohnungsgeberbestätigung. Electronic option (adults only, not for registrations from abroad) via serviceportal.hannover-stadt.de/ewa.",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Region Hannover",
+    "url": "https://www.jobcenter-region-hannover.de/ukraine",
+    "alt_url": "https://www.arbeitsagentur.de/vor-ort/hannover/willkommen/fluchthintergrund/ukraine",
+    "notes": "Requires §24 permit or Fiktionsbescheinigung. Primary URL returned 404 on one direct fetch attempt but is confirmed as a live, indexed official URL via search.",
+    "official_domain": true
+  },
+  "city_ukraine_info_page": "https://www.hannover.de/Leben-in-der-Region-Hannover/B%C3%BCrger-Service/Ausl%C3%A4nder%C2%ADangelegen%C2%ADheiten/Ausl%C3%A4nderbeh%C3%B6rden/Ausl%C3%A4nderbeh%C3%B6rde-der-Region-Hannover/Informationen-f%C3%BCr-Schutzsuchende-aus-der-Ukraine",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 3",
+    "confidence": "high - Ausländerbehörde page directly fetched, page itself shows a 17 Feb 2026 update date",
+    "caveats": "Jobcenter primary URL 404'd once on direct fetch; confirmed live via search only."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "city": "Bochum",
+  "state": "North Rhine-Westphalia",
+  "population": 363441,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia list of German cities by population); should be re-checked for a more recent figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Ausländerbüro der Stadt Bochum",
+    "url": "https://www.bochum.de/Auslaenderbuero",
+    "online_applications": "https://www.bochum.de/Auslaenderbuero_1/Online-Antraege",
+    "booking_portal": "https://www.bochum.de/Online-Terminbuchung",
+    "address": "Rathaus, Willy-Brandt-Platz 2-6, 44777 Bochum",
+    "state_reception_facility": "Landeserstaufnahmeeinrichtung (LEA) NRW, Gersteinring 50, 44791 Bochum - open 24/7, first point of contact for new arrivals in NRW generally, not Bochum-specific",
+    "notes": "The Ukraine-specific FAQ press pages found are dated 1 March 2022 and 27 May 2022 - STALE, treat as background only, not a current step-by-step guide. No current Ukraine-specific walkthrough page found on bochum.de.",
+    "official_domain": true
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://www.bochum.de/Buergerbuero/Dienstleistungen-und-Infos/Anmeldung-in-Bochum",
+    "notes": "Register within 2 weeks of moving in; needs Wohnungsgeberbestätigung + valid ID; appointment required, or online via wohnsitzanmeldung.gov.de since Aug 2024.",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Bochum",
+    "address": "Philippstraße 3, 44803 Bochum",
+    "url": "https://www.bochum.de/Externe-Dienstleistungen/Buergergeld",
+    "dedicated_ukraine_unit": "Integration Point / Team621-UA, tel. 0234 9363-5001, email Jobcenter-Bochum.Team621-UA@jobcenter-ge.de",
+    "notes": "Ukraine-unit contact info sourced from a 27 May 2022 press release - confirm the contact channel is still current before relying on it.",
+    "official_domain": true
+  },
+  "city_ukraine_info_page": "https://www.bochum.de/Pressemeldungen/Pressemeldungen-Ukraine/Hilfe-fuer-Fluechtlinge-aus-der-Ukraine",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 4",
+    "confidence": "medium - core admin pages current, Ukraine-specific detail pages are stale (2022)",
+    "caveats": "Ukraine-specific press pages explicitly dated March/May 2022. Bürgergeld page name may need updating given the mid-2026 Grundsicherung reform."
+  }
+}

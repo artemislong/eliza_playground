@@ -1,0 +1,48 @@
+{
+  "city": "Bielefeld",
+  "state": "North Rhine-Westphalia",
+  "population": 331419,
+  "population_note": "Registered population, Einwohnermelderegister Stadt Bielefeld, 31.12.2025 (actually-registered figure 344,009); ~18th-largest city in Germany. This is the reference/baseline city for this dataset.",
+  "population_source": "https://www.bielefeld.de/sites/default/files/datei/2026/Bevoelkerung_31.12.2025.pdf",
+  "auslanderbehorde": {
+    "name": "Bürgeramt - Kommunale Ausländerbehörde Bielefeld",
+    "url": "https://www.bielefeld.de/ukraine",
+    "booking_portal": "https://service.bielefeld.de",
+    "contact": "abh@bielefeld.de (general), abh.ukraine@bielefeld.de (Ukraine-specific mailbox)",
+    "notes": "No single canonical 'bielefeld.de/auslaenderbehoerde' landing page found; entry point is the Serviceportal plus the dedicated /ukraine hub. New appointment slots release Mon-Fri 20:00 and again 7:30 same day. Refugees who cannot be registered/housed in Bielefeld are directed to the state reception facility (LEA) in Bochum.",
+    "official_domain": true
+  },
+  "welcome_office": {
+    "name": "Willkommen-Büro (Welcome Office)",
+    "description": "Joint project of the City of Bielefeld, AWO Kreisverband Bielefeld, DRK Kreisverband Bielefeld, Diakonie für Bielefeld gGmbH and IBZ Friedenshaus e.V. - first stop for newcomers.",
+    "location": "Neues Rathaus, between main entrance and citizen-services entrance",
+    "phone": "0521 51-27203 / 0521 51-20679",
+    "email": "willkommen@bielefeld.de",
+    "hours": "Mon 9-12 & 13-16, Tue/Wed/Fri 9-12, Thu 9-12 & 14-18",
+    "url": "https://www.bielefeld.de/willkommen-buero"
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://service.bielefeld.de/detail/-/vr-bis-detail/dienstleistung/8420/show",
+    "alt_url": "https://www.bielefeld.de/buergerservice/wohnsitz-ummelden",
+    "booking": "https://www.bielefeld.de/termin (appointment required); online alternative requires BundID",
+    "contact": "buergerberatung@bielefeld.de, phone Mon-Fri 07:30-18:00",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Arbeitplus Bielefeld",
+    "type": "Municipal Optionskommune Jobcenter (not a joint BA institution - hence its own domain, not arbeitsagentur.de)",
+    "url": "https://www.jobcenter-arbeitplus-bielefeld.de/",
+    "address": "Herforder Str. 67, 33602 Bielefeld",
+    "phone": "0521 55617-0",
+    "notes": "Under-65 Ukrainian refugees receive Bürgergeld/Grundsicherung here; 65+ receive Grundsicherung im Alter via the Sozialamt. Employment counseling via Beratungsstelle Arbeit 'Perspektive', tel. 0521 30 575 30.",
+    "official_domain": true,
+    "domain_flag_note": "Not the city's own .de domain but a legitimate public-sector municipal Jobcenter site."
+  },
+  "city_ukraine_info_page": "https://www.bielefeld.de/ukraine",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 4",
+    "confidence": "high - best documented of its batch",
+    "caveats": "No visible 'last updated' date on /ukraine or /willkommen-buero pages, but content (§24 extension to 4 March 2027, Grundsicherung terminology) confirms active maintenance into 2026."
+  }
+}

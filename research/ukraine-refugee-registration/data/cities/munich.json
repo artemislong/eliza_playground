@@ -1,0 +1,33 @@
+{
+  "city": "Munich",
+  "state": "Bavaria",
+  "population": 1487708,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Kreisverwaltungsreferat (KVR), Servicestelle für Zuwanderung und Einbürgerung",
+    "url": "https://stadt.muenchen.de/infos/ukraine_ankommen.html",
+    "address": "Ruppertstraße 19, 80337 München (Entrance A)",
+    "arrival_point": "Dachauer Str. 122, Mon-Fri 08:00-16:00, for an 'Optionierungsschein für Bayern'",
+    "notes": "Once settled, register address at a Bürgerbüro, then submit the §24 permit application online with supporting PDFs (processing 10-12 weeks, no status inquiries answered). Two different KVR phone numbers found in search (+49 89 233-45238 vs +49 89 233-96010) - possibly different units, confirm before use.",
+    "official_domain": true
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://stadt.muenchen.de/service/info/wohnsitzanmeldung/1063475/n0/",
+    "booking": "https://www.muenchen.de/aktuell/termin-fuer-kvr-und-buergerbuero-muenchen-online-vereinbaren (typical 3-6 week wait)",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter München",
+    "url": "https://jobcenter-muenchen.de/?lang=en",
+    "notes": "Responsible for Ukrainian refugees since 1 June 2022. Jobcenter Landkreis München is a SEPARATE office for people living outside the city proper - don't conflate.",
+    "official_domain": true
+  },
+  "city_ukraine_info_page": "https://stadt.muenchen.de/infos/ukraine.html",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 1",
+    "confidence": "medium - no explicit page-update date found",
+    "caveats": "Conflicting KVR phone numbers found; confirm the right one before relying on it."
+  }
+}

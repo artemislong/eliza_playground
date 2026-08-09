@@ -1,0 +1,36 @@
+{
+  "city": "Bremen",
+  "state": "Bremen",
+  "population": 563290,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Migrationsamt Bremen (Der Senator für Inneres und Sport)",
+    "url": "https://www.service.bremen.de/dienstleistungen/ukraine-aufenthalt-in-deutschland-170362",
+    "overview_url": "https://www.service.bremen.de/dl-der-senator-fuer-inneres-und-sport-11729/dl-migrationsamt-100086",
+    "address": "Stresemannstraße 48, 28207 Bremen",
+    "phone": "0421 361-88630",
+    "email": "office@migrationsamt.bremen.de",
+    "notes": "No walk-ins; book by phone or email with name/DOB/address. §24 permits valid on 1 Feb 2025 auto-extended to 4 Mar 2027, no application needed. New arrivals not in reception centers self-arrange an appointment. State reception facility: Lindenstraße 110, 28755 Bremen.",
+    "official_domain": true
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://www.service.bremen.de/wohnsitz_ummelden_alleinige__haupt__oder_nebenwohnung-8353",
+    "notes": "Specific URL 404'd on direct fetch during research - verify via service.bremen.de search. Online option via wohnsitzanmeldung.de (eID required); Bremen offers a Ukrainian-language appointment option via termin.bremen.de.",
+    "fetch_status": "unverified (404 on direct fetch, found via search)",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Bremen",
+    "url": "https://www.jobcenter-bremen.de/ukraine/",
+    "notes": "Requires Fiktionsbescheinigung or §24 residence title; bring Ukrainian passport.",
+    "official_domain": true
+  },
+  "city_ukraine_info_page": "https://www.service.bremen.de/dienstleistungen/ukraine-sozialleistungen-und-wohnraum-fuer-gefluechtete-menschen-aus-der-ukraine-170854",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 3",
+    "confidence": "high - Sozialleistungen page confirmed updated 16.05.2025",
+    "caveats": "Anmeldung-specific URL 404'd directly; confirmed only via search snippet."
+  }
+}

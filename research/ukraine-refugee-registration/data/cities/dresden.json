@@ -1,0 +1,35 @@
+{
+  "city": "Dresden",
+  "state": "Saxony",
+  "population": 555351,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Ausländerbehörde Dresden (Abt. Staatsangehörigkeiten/Migration)",
+    "url": "https://www.dresden.de/de/rathaus/dienstleistungen/abh/ba/aufenthaltsgewaehrung-zum-voruebergehenden-schutz.php",
+    "mirror_url": "https://welcome.dresden.de/de/visum-aufenthalt/aufenthaltstitel/aufenthaltsgewaehrung-zum-voruebergehenden-schutz.php",
+    "notes": "Contact by email stating which permit is wanted, ideally with required documents attached as PDF (proof of habitual residence in Ukraine before 24 Feb 2022, valid travel documents, existing permits). ~4 weeks to invitation letter; appointment itself often ~3 months out; final processing 6-8 weeks; Fiktionsbescheinigung may be issued at the appointment. Unconfirmed claim of a May 2026 office relocation to Lingnerallee 3 (non-official source) - verify directly.",
+    "official_domain": true,
+    "fetch_status": "blocked (HTTP 503 on every direct WebFetch attempt) - all facts from search-engine snippets only, NOT directly verified. Recommend manual browser check."
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://www.dresden.de/de/rathaus/dienstleistungen/wohnsitz_meldung_d115.php?shortcut=Wohnsitz",
+    "booking": "https://termine-buergerbuero.dresden.de",
+    "fetch_status": "blocked (503) - via search snippet only",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Dresden",
+    "url": "https://www.arbeitsagentur.de/vor-ort/jobcenter/jobcenter-dresden-dresden.html",
+    "city_portal_url": "https://www.dresden.de/jobcenter",
+    "notes": "Online services via jobcenter.digital.",
+    "official_domain": true
+  },
+  "city_ukraine_info_page": "https://www.dresden.de/de/leben/gesellschaft/migration/ukraine-hilfe-2025.php",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 3",
+    "confidence": "low - dresden.de blocked all direct fetch attempts (HTTP 503); every Dresden fact rests on search-engine snippets, not a direct page read",
+    "caveats": "MUST be manually re-verified in a real browser before being relied on."
+  }
+}

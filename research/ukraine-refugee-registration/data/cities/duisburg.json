@@ -1,0 +1,43 @@
+{
+  "city": "Duisburg",
+  "state": "North Rhine-Westphalia",
+  "population": 495152,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Ausländerbehörde Duisburg (Amt für Integration und Einwanderungsservice)",
+    "url": "https://www.duisburg.de/allgemein/fachbereiche/ukraine/faq-fuer_ukrainische_fluechtlinge.php",
+    "overview_url": "https://www.duisburg.de/allgemein/fachbereiche/33/",
+    "branches_url": "https://www.duisburg.de/vv/oe/Dezernat-VII/33/2/",
+    "address": "Friedrich-Wilhelm-Str. 12-14 (Ecke Wallstraße), 47051 Duisburg, with Nord/West/Mitte-Süd branches",
+    "email": "aie@stadt-duisburg.de",
+    "phone": "0203 94000",
+    "booking": "https://termine.duisburg.de/",
+    "notes": "Newly arrived/unregistered Ukrainians must appear in person Mon-Fri 8:00-15:00 at Friedrich-Wilhelm-Str. 12-14 for initial registration; self-arranged arrivals can instead email/call ahead. Office operates 'nearly exclusively digitally' - online applications required before most appointments.",
+    "official_domain": true,
+    "last_updated_on_page": "2025-02-26",
+    "fetch_status": "directly fetched and confirmed"
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://www.duisburg.de/vv/produkte/pro_du/dez_ob/90/elektronische-wohnsitzanmeldung",
+    "booking": "https://www.duisburg.de/allgemein/fachbereiche/90/terminvereinbarung-buergerservice",
+    "notes": "Electronic option requires BundID/eID; in person at 7 Bürger-Service-Stationen.",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Duisburg",
+    "url": "https://jobcenter-du.de/",
+    "ukraine_section_url": "https://jobcenter-du.de/ukraine",
+    "phone": "0203-302-1910",
+    "notes": "Ukraine section found via search but returned 404 on direct fetch - not directly verified. Duisburg's own FAQ page notably does NOT cover Jobcenter procedure itself and states benefits initially fall under Asylbewerberleistungsgesetz pending registration - cross-check current eligibility (this matches the federal Rechtskreiswechsel uncertainty noted in data/federal.json).",
+    "official_domain": true,
+    "fetch_status": "blocked (404 on direct fetch) - found via search only"
+  },
+  "city_ukraine_info_page": "https://www.duisburg.de/allgemein/fachbereiche/ukraine/faq-fuer_ukrainische_fluechtlinge.php",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 3",
+    "confidence": "high for Ausländerbehörde/FAQ (directly fetched, dated 26.02.2025); low for Jobcenter Ukraine section (unverified)",
+    "caveats": "Duisburg's official FAQ implies new arrivals may initially be on AsylbLG, not Bürgergeld, pending registration - consistent with the federal-level Rechtskreiswechsel reform in flux as of Aug 2026."
+  }
+}

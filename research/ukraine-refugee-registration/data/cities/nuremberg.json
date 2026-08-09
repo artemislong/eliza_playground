@@ -1,0 +1,38 @@
+{
+  "city": "Nuremberg",
+  "state": "Bavaria",
+  "population": 510632,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Amt für Migration und Integration der Stadt Nürnberg",
+    "url": "https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/sozialhilfe_ukraine.html",
+    "landing_url": "https://www.nuernberg.de/internet/auslaenderbehoerde/",
+    "address": "Äußere Laufer Gasse 25 (visits: Regensburger Str. 231), 90478 Nürnberg",
+    "phone": "0911 231-4700 (Tue-Thu 8:30-12:30)",
+    "notes": "Dedicated 'Ankommen in Nürnberg' arrival page (last updated 3 Jul 2026): 1) Register first at a Bürgeramt with passport + housing proof. 2) Apply for the §24 residence permit online via the 'Mein Nürnberg' service platform; office then schedules PIK biometric registration (photo + fingerprints). Permit valid 1 year, renewable, confers work authorization.",
+    "official_domain": true,
+    "last_updated_on_page": "2026-07-03",
+    "fetch_status": "directly fetched and confirmed - most complete and clearly-dated page of this batch"
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://www.nuernberg.de/internet/stadtportal/ukraine_ankommen.html",
+    "alt_url": "https://www.nuernberg.de/internet/buergeramt_mitte/wohneninnuernberg.html",
+    "online_option": "wohnungswechsel.nuernberg.de",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Nürnberg-Stadt",
+    "phone": "0911 4007100 (Mon-Fri 8-18)",
+    "notes": "Contact given on the city's 'Ankommen' arrival page; requires §24 permit or Fiktionsbescheinigung.",
+    "url": "https://www.nuernberg.de/internet/stadtportal/ukraine_ankommen.html",
+    "official_domain": true
+  },
+  "city_ukraine_info_page": "https://www.nuernberg.de/internet/stadtportal/ukraine_hilfe.html",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 3",
+    "confidence": "high - directly fetched, clearly dated (3 Jul 2026)",
+    "caveats": "Notable open policy question flagged by officials here: a proposed 2025-2026 shift moving newer Ukrainian arrivals from Jobcenter/Bürgergeld to Sozialamt/AsylbLG benefits was called 'administratively not feasible short-term' by Nuremberg officials - consistent with the federal-level uncertainty noted in data/federal.json."
+  }
+}

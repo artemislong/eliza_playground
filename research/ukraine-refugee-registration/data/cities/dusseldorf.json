@@ -1,0 +1,38 @@
+{
+  "city": "Düsseldorf",
+  "state": "North Rhine-Westphalia",
+  "population": 619477,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Kommunale Ausländerbehörde (Amt 54/3)",
+    "url": "https://www.duesseldorf.de/auslaenderamt/aufenthalt/voelkerrechtliche-humanitaere-oder-politische-gruende/gefluechtete-aus-der-ukraine",
+    "address": "Erkrather Straße 377, 40231 Düsseldorf",
+    "phone": "0211 89-91",
+    "email": "auslaenderamt@duesseldorf.de",
+    "notes": "Confirms §24(1) permits valid on 1 Feb 2025 auto-extended to 4 March 2026 (note: check for the further extension to 4 March 2027 referenced by other cities' more-recently-updated pages), no appointment needed for extension. First-time applicants use the 'Aufenthaltserlaubnis erstmalig beantragen' link on the same page. 24/7 'Info-Point Ukraine' behind Hauptbahnhof, Bertha-von-Suttner-Platz 1 (1st floor above vaccination center). A consolidated digital intake form may exist at digitalesamt.duesseldorf.de/erstaufnahme (search snippet only, not independently fetched).",
+    "official_domain": true,
+    "fetch_status": "directly fetched and confirmed"
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://service.duesseldorf.de/suche/-/egov-bis-detail/dienstleistung/227/show",
+    "notes": "Register within 2 weeks, appointment required, new slots released daily 9am, or online with eID.",
+    "fetch_status": "confirmed reachable (HTTP 200)",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Düsseldorf",
+    "url": "https://www.jobcenter-duesseldorf.de/finanzielle-hilfen/geld-zum-leben/ukraine",
+    "notes": "Integration Point at Grafenberger Allee 300, 40237 Düsseldorf.",
+    "official_domain": true,
+    "domain_flag_note": "Official joint Jobcenter (SGB II Trägerschaft) domain, not a duesseldorf.de subdomain.",
+    "fetch_status": "confirmed reachable (HTTP 200)"
+  },
+  "city_ukraine_info_page": "https://www.duesseldorf.de/index.php?L=1&id=700029609",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 2",
+    "confidence": "high",
+    "caveats": "Page cited 4 March 2026 extension - other cities' more recent pages reference the further extension to 4 March 2027; the underlying rule (see data/federal.json) is the later one."
+  }
+}

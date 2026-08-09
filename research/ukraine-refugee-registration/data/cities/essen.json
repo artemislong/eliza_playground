@@ -1,0 +1,39 @@
+{
+  "city": "Essen",
+  "state": "North Rhine-Westphalia",
+  "population": 579432,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia); re-check for a current figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Staatsangehörigkeits- und Ausländerbehörde (ABH)",
+    "url": "https://www.essen.de/leben/migration_und_integration/hilfen_fuer_menschen_aus_der_ukraine_3.de.jsp",
+    "overview_url": "https://www.essen.de/leben/migration_und_integration/staatsangehoerigkeits__und_auslaenderangelegenheiten/startseite_auslaenderbehoerde.de.html",
+    "address": "Kruppstraße 16",
+    "phone": "+49 201 88-38883",
+    "email": "abh@essen.de",
+    "notes": "Appointments for Ukrainian asylum seekers only by phone 0201 88-35555 (families book together, state headcount in advance); walk-ins not accepted; interpreters on site. NOTE: an address inconsistency was found between Essen's own pages for a related 'Servicestelle Flüchtlinge' (social-benefits/housing intake, NOT the Ausländerbehörde) - listed as both Altendorfer Str. 103 and Steubenstraße 53 on different subpages; likely an un-updated relocation. Confirm by phone (0201 88-35555) before travel.",
+    "official_domain": true,
+    "last_updated_on_page": "2025-08-20",
+    "fetch_status": "directly fetched and confirmed, most current page of this batch"
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://service.essen.de/detail/-/vr-bis-detail/dienstleistung/41483/show",
+    "notes": "Register within 14 days; personal appearance of >=1 family member; bring ID + Wohnungsgeberbestätigung (mandatory); appointment-only via service.essen.de or hotline +49 201 88-33222.",
+    "fetch_status": "directly fetched",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Essen",
+    "url": "https://www.essen.de/leben/soziales_und_arbeit/jobcenter/jobcenter_essen_startseite.de.html",
+    "notes": "No Ukraine-specific Jobcenter subpage found; general SGB II eligibility (residence permit §24/Fiktionsbescheinigung) explained on the Ukraine finance-hilfe page instead.",
+    "official_domain": true,
+    "fetch_status": "confirmed reachable (HTTP 200)"
+  },
+  "city_ukraine_info_page": "https://www.essen.de/leben/migration_und_integration/hilfen_fuer_menschen_aus_der_ukraine.de.jsp",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 2",
+    "confidence": "high for Ausländerbehörde page (dated 20.08.2025); flagged inconsistency for a related social-benefits office address",
+    "caveats": "Address inconsistency for 'Servicestelle Flüchtlinge' (Altendorfer Str. 103 vs Steubenstraße 53) unresolved - confirm by phone."
+  }
+}

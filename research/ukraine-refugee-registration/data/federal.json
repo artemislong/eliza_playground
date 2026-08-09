@@ -1,0 +1,98 @@
+{
+  "_meta": {
+    "topic": "Federal (nationwide) legal framework, registration process, and benefits for Ukrainian refugees in Germany",
+    "applies_to": "All German cities/municipalities - this is federal law, implemented locally",
+    "research_date": "2026-08-09",
+    "source_policy": "Government sources only (.de official domains: germany4ukraine.de, bmas.de, bundesregierung.de, gesetze-im-internet.de, sgb2.info, bundesrat.de, bundestag.de). Non-government sources used only for cross-check, never as sole citation."
+  },
+  "legal_basis": {
+    "law": "§24 Aufenthaltsgesetz (AufenthG) - residence permit for temporary protection, implementing the EU Temporary Protection Directive (2001/55/EC, activated by EU Council Decision 2022/382)",
+    "who_qualifies": [
+      "Ukrainian nationals resident in Ukraine before 24 February 2022",
+      "Stateless persons / third-country nationals who held international or equivalent protection in Ukraine before 24 Feb 2022",
+      "Family members (spouse, unmarried partner, unmarried minor children, certain close relatives) of the above, regardless of their own nationality",
+      "NOTE: for third-country nationals/stateless persons who fled Ukraine WITHOUT permanent Ukrainian residence rights or protection status there, the 'Ukraine-Aufenthalts-Übergangsverordnung' ceased to apply on 5 March 2025 (i.e. this narrower group no longer automatically qualifies)"
+    ],
+    "source": {
+      "title": "Registration, residence permit and asylum - Germany for Ukraine",
+      "url": "https://www.germany4ukraine.de/EN/einreise-aufenthalt-und-rueckkehr/ukraine-aufenthaltserlaubnis/seite_node.html",
+      "publisher": "Federal Government (interministerial portal, run by BMI/BAMF)",
+      "accessed": "2026-08-09"
+    }
+  },
+  "current_validity_and_extension": {
+    "status_as_of_2026-08-09": "Residence permits under §24 AufenthG that were valid on 1 February 2026 are AUTOMATICALLY extended until 4 March 2027, without needing to apply or visit the Ausländerbehörde. This includes the right to work. The extension was implemented by the 'Zweite Verordnung zur Änderung der Ukraine-Aufenthaltserlaubnis-Fortgeltungsverordnung' (October 2025).",
+    "sources": [
+      {
+        "title": "Verordnung zur Regelung der Fortgeltung der gemäß § 24 Absatz 1 Aufenthaltsgesetz erteilten Aufenthaltserlaubnisse für vorübergehend Schutzberechtigte aus der Ukraine (UkraineAufenthFGV)",
+        "url": "https://www.gesetze-im-internet.de/ukraineaufenthfgv/BJNR14E0A0023.html",
+        "publisher": "Bundesministerium der Justiz / gesetze-im-internet.de (official federal law text portal)",
+        "accessed": "2026-08-09"
+      },
+      {
+        "title": "BMI aktualisiert Hinweise zum vorübergehenden Schutz für Geflüchtete aus der Ukraine",
+        "url": "https://www.asyl.net/view/bmi-aktualisiert-hinweise-zum-voruebergehenden-schutz-fuer-gefluechtete-aus-der-ukraine",
+        "note": "asyl.net is a legal-practice news site, used here only to cross-check the BMI guidance; the primary source is the official regulation text above.",
+        "accessed": "2026-08-09"
+      }
+    ]
+  },
+  "registration_process_generic": {
+    "steps": [
+      "New arrivals must report in person to the local Ausländerbehörde (foreigners' registration/immigration office) responsible for their place of stay, where staff check eligibility under §24 AufenthG.",
+      "On registration, the person typically receives one of: an Ankunftsnachweis (arrival certificate), a Fiktionsbescheinigung (provisional residence document), or an Anlaufbescheinigung (reception-facility certificate) while the residence permit is processed.",
+      "Mandatory address registration (Anmeldung) must also be completed at the local Meldebehörde/Bürgeramt once a fixed address is available - this is a separate step from the Ausländerbehörde process and is required by German residence law for anyone staying more than a short period.",
+      "Exact local procedure, required documents, and whether an appointment is needed varies by city - the federal portal explicitly says: 'Please inquire about the recommendations of the local immigration authorities responsible for you regarding the time and manner of submitting an application.' This is why a per-city lookup is necessary (see city dataset)."
+    ],
+    "source": {
+      "url": "https://www.germany4ukraine.de/EN/einreise-aufenthalt-und-rueckkehr/ukraine-aufenthaltserlaubnis/seite_node.html",
+      "accessed": "2026-08-09"
+    }
+  },
+  "benefits": {
+    "labor_market_access": {
+      "summary": "Immediate and unrestricted access to the German labor market once the §24 residence permit / Fiktionsbescheinigung is issued - no separate work permit needed.",
+      "source_url": "https://www.germany4ukraine.de/EN/einreise-aufenthalt-und-rueckkehr/ukraine-aufenthaltserlaubnis/seite_node.html"
+    },
+    "cash_benefits": {
+      "IMPORTANT_2026_CHANGE_IN_PROGRESS": "As of the research date (9 Aug 2026) there are TWO overlapping reforms affecting which cash-benefit regime a Ukrainian refugee falls under. Verify current status directly at the official sgb2.info FAQ or the local Jobcenter before relying on this for a specific case - the legislative situation was still moving in mid-2026.",
+      "arrivals_before_2025-04-01": "Receive Grundsicherung für Arbeitsuchende (formerly branded 'Bürgergeld', SGB II) via the local Jobcenter, on the same terms as German citizens - this was the rule since June 2022 (equal treatment decision by the Bundestag).",
+      "arrivals_after_2025-04-01": {
+        "planned_change": "Under the 'Leistungsrechtsanpassungsgesetz' (cabinet-approved 19 Nov 2025), Ukrainian refugees who arrived after 1 April 2025 are to be moved from SGB II to the Asylbewerberleistungsgesetz (AsylbLG) - benefits roughly 20% lower than Bürgergeld/Grundsicherung. A 3-month transition applies to anyone already receiving SGB II benefits when the law takes effect.",
+        "legislative_status_as_of_2026-08-09": "NOT CONFIRMED FINAL. As of the sources found: first reading in the Bundestag mid-January 2026, Bundestag committee hearing 23 Feb 2026, Bundesrat critical statement 30 Jan 2026, Bundesrat plenary discussion 8 May 2026, and reporting as late as sources dated 2026 describes the law as 'stuck in the Bundesrat' (im Bundesrat fest) with the planned 1 July 2026 start date explicitly described as uncertain / possibly delayed. NO source found confirms final passage or a definitive effective date. Immigrants/case workers should check the current status directly.",
+        "authoritative_check_url": "https://www.sgb2.info/DE/Service/Publikationen/Flucht/publikationen-Flucht/rechtskreiswechsel-faq-art.html",
+        "authoritative_check_url_2": "https://www.bundesrat.de/DE/plenum/bundesrat-kompakt/26/1066/1066-pk.html"
+      },
+      "general_note": "Regardless of which benefit track applies, refugees from Ukraine are NOT required to apply for asylum to secure residence rights or benefits.",
+      "application_process": "Apply via paper form or the Jobcenter's online procedure ('JOBCENTER.DIGITAL' where available). Advisory centres (e.g. in Berlin) offer help in Ukrainian/Russian.",
+      "sources": [
+        {"url": "https://www.germany4ukraine.de/EN/arbeit-und-soziales/ukrainer-sozialleistungen/seite_node.html", "accessed": "2026-08-09"},
+        {"url": "https://www.bmas.de/DE/Service/Presse/Pressemitteilungen/2025/leistungsrechtsanpassungsgesetz-im-kabinett-beschlossen.html", "accessed": "2026-08-09"},
+        {"url": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-rechtskreiswechsel-2382474", "accessed": "2026-08-09"}
+      ]
+    },
+    "general_benefit_system_rename": {
+      "note": "Separately from the Ukraine-specific Rechtskreiswechsel above, the whole 'Bürgergeld' system (SGB II) for all recipients (German and foreign) is being restructured/renamed to 'Grundsicherung für Arbeitsuchende' (also referred to as 'Grundsicherungsgeld' in some coverage) starting 1 July 2026, with stricter cooperation duties and sanctions. This affects anyone still on the SGB II track. This rename law is CONFIRMED PASSED (Bundestag, 5 March 2026) - distinct from, and further along than, the Ukraine-specific Leistungsrechtsanpassungsgesetz above, which was still contested in the Bundesrat as of the sources found.",
+      "sources": [
+        {"url": "https://www.bundesregierung.de/breg-de/aktuelles/neue-grundsicherung-2399562", "accessed": "2026-08-09"},
+        {"url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw10-de-grundsicherung-1150460", "accessed": "2026-08-09", "note": "cited by a city-batch research agent; corroborates passage date 5 March 2026"}
+      ]
+    },
+    "health_insurance": {
+      "summary": "Ukrainian refugees with a §24 residence permit are entitled to statutory health insurance (gesetzliche Krankenversicherung, GKV) with the full standard benefits catalogue, on the same solidarity-principle basis as German members, for the duration of their recognized residence.",
+      "source_url": "https://www.germany4ukraine.de/EN/medizinische-versorgung/krankenversicherung-ukrainer/seite_node.html",
+      "accessed": "2026-08-09"
+    },
+    "child_benefit_kindergeld": {
+      "summary": "Refugees from Ukraine can claim Kindergeld (child benefit), Elterngeld (parental allowance), Kinderzuschlag (child supplement) and Unterhaltsvorschuss (advance maintenance) under conditions similar to residents. From 1 January 2026 the Familienkasse pays EUR 259/month per child.",
+      "source_url": "https://www.germany4ukraine.de/EN/familie-und-kind/finanzielle-unterstuetzung-fuer-familien/seite.html",
+      "accessed": "2026-08-09"
+    },
+    "integration_courses": {
+      "summary": "Access to Integrationskurse (German-language + orientation courses) is available; participation can also be relevant to residence-status conditions and, under the new benefit-reform proposals, to sanction/cooperation rules.",
+      "source_url": "https://www.germany4ukraine.de/EN/startseite_node.html",
+      "accessed": "2026-08-09"
+    }
+  },
+  "note_on_gender": "The §24 AufenthG registration requirements and listed benefits are identical regardless of the applicant's sex. Some cities/Federal states additionally run women- and family-specific support hotlines/shelters; where found, these are noted in the per-city dataset, but they are supplementary services, not separate legal requirements."
+}

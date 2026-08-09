@@ -1,0 +1,43 @@
+{
+  "city": "Wuppertal",
+  "state": "North Rhine-Westphalia",
+  "population": 354572,
+  "population_note": "31 Dec 2021 figure (Destatis/Wikipedia list of German cities by population); should be re-checked for a more recent figure.",
+  "population_source": "https://en.wikipedia.org/wiki/List_of_cities_in_Germany_by_population",
+  "auslanderbehorde": {
+    "name": "Ausländerbehörde Wuppertal",
+    "url": "https://integration.wuppertal.de/auslaenderbehoerde/001-Auslaenderbehoerde.php",
+    "notes": "Direct fetch of wuppertal.de / integration.wuppertal.de returned HTTP 403 to our research tool on every attempt; facts here are reconstructed from search-engine-indexed snippets of these exact official URLs, NOT a direct page render. Should be manually re-verified by opening the links directly.",
+    "official_domain": true,
+    "fetch_status": "blocked (403) - provisionally confirmed via search snippets only"
+  },
+  "one_stop_shop": {
+    "name": "Ukraine Service Center (2022) -> Haus der Integration (current, since 2 Jan 2024)",
+    "description": "Combined Ausländerbehörde + Einwohnermeldeamt + Jobcenter registration originally co-located at Wicküler Park/Wicküler City (2022). As of 2 Jan 2024, first point of contact/counseling for Ukrainian refugees moved to Haus der Integration.",
+    "address": "Friedrich-Engels-Allee 28, 42103 Wuppertal",
+    "hours": "Mon-Thu 8:00-16:00, Fri 8:00-14:00",
+    "phone": "0202 563 4831",
+    "url": "https://integration.wuppertal.de/Weitere_Kachelinhalte/Ukraine/ukraine.php"
+  },
+  "burgeramt_anmeldung": {
+    "url": "https://www.wuppertal.de/vv/produkte/003/102370100000770429.php",
+    "booking": "https://www.wuppertal.de/vv/produkte/003/Kombi_Termine.php",
+    "notes": "Main Bürgeramt office reportedly relocated to Döppersberg 41, Wuppertal-Elberfeld effective 19 Dec 2025 (per search snippet, not directly rendered).",
+    "official_domain": true
+  },
+  "jobcenter": {
+    "name": "Jobcenter Wuppertal",
+    "type": "Municipal Optionskommune Jobcenter (not a joint BA institution, hence its own domain)",
+    "address": "Bachstr. 2, 42275 Wuppertal",
+    "url": "https://jobcenter.wuppertal.de/antraege/content/Onlineantrag.php",
+    "official_domain": true,
+    "fetch_status": "blocked (403) - provisionally confirmed via search snippets only"
+  },
+  "city_ukraine_info_page": "https://www.wuppertal.de/rathaus-buergerservice/europa/ukrainehilfe-informationen.php",
+  "verification": {
+    "verified_date": "2026-08-09",
+    "researched_via": "background research agent, batch 4",
+    "confidence": "low-medium - all facts from search snippets, direct page fetch blocked (403)",
+    "caveats": "wuppertal.de and integration.wuppertal.de blocked automated fetch; a human must open the links directly to confirm current wording before use."
+  }
+}
